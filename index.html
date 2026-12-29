@@ -1,23 +1,834 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#190d16">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#190d16">
 <title>FARAH | My Favorite Person ❤️</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
 <style>
-:root{--bg:#190d16;--card:#2c1925;--pink:#ed9fbb;--pink2:#ffbfd5;--gold:#d1ae7c;--white:#fff5f8;--muted:#c1a9b6;--border:#ffffff19}*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{background:var(--bg);color:var(--white);font-family:Cairo,sans-serif;overflow-x:hidden}button,input{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}.navbar{position:sticky;top:0;z-index:5;padding:13px 7%;display:flex;justify-content:space-between;align-items:center;background:#190d16ed;backdrop-filter:blur(15px);border-bottom:1px solid var(--border)}.logo,footer strong{font:600 25px 'Playfair Display',serif;color:var(--pink);letter-spacing:4px}.nav-links{display:flex;gap:18px;font-size:13px;color:var(--muted)}.nav-links a:hover{color:var(--pink)}.hero{min-height:85vh;padding:75px 10%;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px;background:radial-gradient(ellipse at 10% 30%,#7a345355,transparent 45%),radial-gradient(ellipse at 90% 80%,#a14b7033,transparent 45%)}.eyebrow{color:var(--gold);letter-spacing:3px;font-size:12px}.hero h1{font-size:clamp(38px,5vw,64px);line-height:1.6;margin-top:15px}.hero h1 span{display:block;color:var(--pink)}.hero p,.section-title p{color:var(--muted);line-height:2.3;margin-top:18px}.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--pink);background:var(--pink);color:#24111c;font-weight:700;padding:12px 24px;margin-top:22px;border-radius:3px}.btn:hover{background:transparent;color:var(--pink)}.outline{background:transparent;color:var(--gold);border-color:var(--gold)}.hero-image{height:410px;max-width:350px;width:100%;margin:auto;padding:10px;border:1px solid var(--gold);background:#30202b;position:relative}.hero-image img{width:100%;height:100%;object-fit:cover}.placeholder{height:100%;display:grid;place-items:center;text-align:center;color:var(--pink);font-size:20px;line-height:2}.caption{position:absolute;bottom:-18px;left:-15px;background:var(--card);padding:10px 17px;color:var(--gold);font-family:'Playfair Display',serif}.section{padding:75px 8%}.section-title{text-align:center;margin:0 auto 38px}.section-title small{color:var(--gold);letter-spacing:3px;font-size:11px}.section-title h2{color:var(--pink);font-size:32px;margin:10px}.line{width:50px;height:1px;background:var(--gold);margin:15px auto}.letter-section,.messages-section,.music-section{background:linear-gradient(140deg,#291723,#1c1119)}.letter-card,.music-card,.date-box,.final-box{max-width:820px;margin:auto;padding:38px 28px;text-align:center;border:1px solid #d1ae7c66;background:#ffffff05}.letter-card .icon{font-size:42px;color:var(--pink)}.letter-card p{color:#f1dbe5;line-height:2.5;white-space:pre-line;margin-top:20px}.signature{color:var(--gold);font:22px 'Playfair Display',serif;margin-top:25px}.gallery-tools{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:25px}.gallery-tools input,.music-card input{display:none}.gallery-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}.gallery-item{height:260px;position:relative;overflow:hidden;background:#382431;border:1px solid var(--border)}.gallery-item img{width:100%;height:100%;object-fit:cover;cursor:pointer}.gallery-item button{position:absolute;top:8px;left:8px;border:0;border-radius:50%;background:#190d16dd;color:white;width:30px;height:30px}.gallery-empty{grid-column:1/-1;padding:38px;text-align:center;color:var(--muted);border:1px dashed #ed9fbb55;line-height:2}.photo-count{color:var(--gold);text-align:center;margin-bottom:20px}.messages-grid,.secret-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.message-card,.secret-card{background:linear-gradient(145deg,#392132,#281724);padding:23px;border:1px solid var(--border);min-height:155px}.message-card span{color:var(--gold);font-size:12px}.message-card h3{color:var(--pink);margin:10px 0}.message-card p{color:#d6bdca;font-size:13px;line-height:2}.reasons-box{max-width:700px;margin:auto;padding:38px 24px;background:linear-gradient(145deg,#432438,#271622);text-align:center;border:1px solid #d1ae7c55}.reason-count{color:var(--gold);font-size:13px}.reason-heart{font-size:48px;margin:15px}.reason-text{font-size:22px;color:var(--pink2);min-height:60px;line-height:2}.secret-card{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;color:var(--pink);min-height:120px}.secret-card span{font-size:30px}.note-box{display:none;margin:20px auto 0;max-width:700px;padding:25px;background:#30202b;color:var(--pink2);text-align:center;line-height:2.3}.disc{height:100px;width:100px;border-radius:50%;background:linear-gradient(135deg,#e99bb7,#76506a);display:grid;place-items:center;font-size:40px;margin:0 auto 20px}.music-card h3{color:var(--pink)}.music-card p,.days-label{color:var(--muted);margin-top:8px}.music-card audio{width:100%;margin-top:20px}.date-box input{display:block;margin:18px auto;padding:10px}.days-number{font-size:44px;color:var(--pink);font-weight:800}.final-box{background:linear-gradient(140deg,#4b293c,#251622)}.gift{font-size:55px;margin-bottom:15px}#finalMessage{display:none;color:#ffd3e3;line-height:2.5;margin-top:25px;white-space:pre-line}.lightbox{display:none;position:fixed;inset:0;z-index:10;background:#08050bed;justify-content:center;align-items:center;padding:20px}.lightbox.active{display:flex}.lightbox img{max-width:95%;max-height:85vh;object-fit:contain}.lightbox button{position:absolute;top:10px;left:20px;background:transparent;color:#fff;font-size:35px;border:0}footer{background:#100810;border-top:1px solid var(--border);padding:35px 20px;text-align:center;color:var(--muted);line-height:2.2}footer strong{font-size:27px}@media(max-width:850px){.hero{grid-template-columns:1fr;text-align:center}.hero p{margin:18px auto}.gallery-grid{grid-template-columns:repeat(3,1fr)}.messages-grid,.secret-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:600px){.navbar{padding:12px 4%}.logo{font-size:19px}.nav-links{gap:8px;font-size:10px}.hero{padding:65px 6% 50px}.hero h1{font-size:36px}.hero-image{height:350px}.section{padding:58px 5%}.section-title h2{font-size:26px}.gallery-grid{grid-template-columns:repeat(2,1fr);gap:9px}.gallery-item{height:205px}.messages-grid{grid-template-columns:1fr}.letter-card{padding:28px 18px}}
-</style></head><body>
-<nav class="navbar"><a class="logo" href="#home">FARAH.</a><div class="nav-links"><a href="#home">الرئيسية</a><a href="#letter">رسالتي</a><a href="#gallery">الصور</a><a href="#messages">كلام ليكي</a><a href="#music">الأغنية</a></div></nav>
-<header class="hero" id="home"><div><div class="eyebrow">A LITTLE PIECE OF MY HEART</div><h1>إنتِ أجمل صدفة<span>حصلت في حياتي يا فرح ❤️</span></h1><p>إلى أجمل فرح في الدنيا... يمكن الموقع ده مجرد أكواد وصور وكلام، لكن وراه شخص حب يعملك حاجة مختلفة، حاجة تكون مخصوص ليكي إنتِ وبس.</p><a class="btn" href="#letter">ابدئي الحكاية ♡</a></div><div class="hero-image" id="heroImage"><div class="placeholder">🌹<br>صورة فرح الرئيسية<br>أضيفي صورك من الألبوم</div><div class="caption">My Favorite Person.</div></div></header>
-<section class="section letter-section" id="letter"><div class="section-title"><small>WORDS FROM MY HEART</small><h2>رسالة ليكي يا فرح 💌</h2><div class="line"></div><p>في كلام كتير نفسي أقولهولك...</p></div><div class="letter-card"><div class="icon">♡</div><p>يا فرح...\n\nمش عارف أبدأ كلامي منين، بس كل اللي أعرفه إني حبيت أعملك حاجة مختلفة، حاجة أول ما تشوفيها تعرفي إنها معمولة مخصوص عشانك.\n\nيمكن الكلام ساعات ميقدرش يوصف كل اللي جوانا، لكن حبيت أقولك إنك إنسانة جميلة، وإن وجودك وضحكتك وتفاصيلك الصغيرة ليهم مكانة حلوة.\n\nأتمنى أشوفك دايماً مبسوطة، وكل يوم في حياتك يكون أحلى من اللي قبله.\n\nولو الموقع ده قدر يرسم ابتسامة صغيرة على وشك، يبقى أنا كده حققت أحلى هدف.\n\nخلي بالك من نفسك يا فرح، ومتنسيسش إنك تستاهلي كل حاجة جميلة. ❤️</p><div class="signature">With Love, Always ♡</div></div></section>
-<section class="section" id="gallery"><div class="section-title"><small>YOUR BEAUTIFUL WORLD</small><h2>ألبوم صور فرح 📸</h2><div class="line"></div><p>ضيف صورك المفضلة عشان تظهر في الألبوم.</p></div><div class="gallery-tools"><label class="btn">+ إضافة صور<input type="file" id="photos" accept="image/*" multiple></label><button class="btn outline" id="clearPhotos">حذف كل الصور</button></div><p class="photo-count" id="photoCount">0 / 20 صورة</p><div class="gallery-grid" id="galleryGrid"><div class="gallery-empty">❤️<br>صور فرح الجميلة هتظهر هنا<br>ابدئي بإضافة صورك من جهازك.</div></div></section>
-<section class="section messages-section" id="messages"><div class="section-title"><small>SWEET WORDS FOR YOU</small><h2>كلام من قلبي ليكي 💗</h2><div class="line"></div><p>رسائل مخصوص لفرح.</p></div><div class="messages-grid"><article class="message-card"><span>01 — LOVE</span><h3>إنتِ حكاية جميلة</h3><p>في ناس بتعدي في حياتنا عادي، وفي ناس بتسيب أثر حلو من غير ما تحاول. إنتِ من النوع التاني، وده شيء مميز جداً.</p></article><article class="message-card"><span>02 — SMILE</span><h3>ضحكتك حكاية</h3><p>لو الضحكة الحلوة كانت جائزة، فأنتِ تستاهلي تاخدي المركز الأول كل يوم. ابتسامتك أحلى بكتير من أي حاجة تانية.</p></article><article class="message-card"><span>03 — CUTE</span><h3>يا بنتي إنتِ جميلة!</h3><p>واضح إنك واخدة كورس احتراف في خطف الانتباه. الواحد ينسى كان داخل يقول إيه أصلاً 😂❤️</p></article><article class="message-card"><span>04 — CARE</span><h3>خلي بالك من نفسك</h3><p>اهتمي بنفسك وادي لنفسك وقت ترتاحي. إنتِ كفاية زي ما إنتِ، وتستاهلي كل حاجة جميلة.</p></article><article class="message-card"><span>05 — HAPPINESS</span><h3>نفسي أشوفك مبسوطة</h3><p>نفسي كل حاجة نفسك فيها تتحقق، وكل حلم عندك يبقى حقيقة. إنتِ تستاهلي الفرحة من غير أي سبب.</p></article><article class="message-card"><span>06 — FOREVER</span><h3>إلى فرح ❤️</h3><p>إنتِ شخص يستاهل الكلام الحلو والاهتمام. خلي أيامك مليانة حب وفرحة، ومتخليش حاجة تطفي النور اللي جواكي.</p></article></div></section>
-<section class="section" id="reasons"><div class="section-title"><small>A FEW REASONS</small><h2>أسباب تخليكي مميزة ❤️</h2><div class="line"></div><p>كل مرة اضغطي واكتشفي سبب جديد.</p></div><div class="reasons-box"><div class="reason-count" id="reasonCount"></div><div class="reason-heart">❤️</div><div class="reason-text" id="reasonText"></div><button class="btn" id="nextReason">السبب التالي ←</button></div></section>
-<section class="section" id="secrets"><div class="section-title"><small>OPEN WHEN YOU NEED</small><h2>رسائل صغيرة ليكي 💌</h2><div class="line"></div><p>اختاري الرسالة اللي محتاجة تسمعيها دلوقتي.</p></div><div class="secret-grid"><button class="secret-card" data-note="عارفة إن مش كل الأيام سهلة، بس متنسيش إنك أقوى من أيام كتير عدت عليكي. خدي نفس وافتكري إنك تستاهلي كل الخير ❤️"><span>🌧️</span><strong>افتحيني وقت الزعل</strong></button><button class="secret-card" data-note="لو إنتِ مبسوطة دلوقتي، أتمنى الفرحة دي تفضل معاكي كتير. اضحكي من قلبك واحتفلي بكل حاجة حلوة 🌸"><span>🌸</span><strong>افتحيني وقت الفرح</strong></button><button class="secret-card" data-note="دي رسالة بتقولك إنك شخص ليه مكانة حلوة، وإن فيه حد حب يعملك موقع كامل عشان يفرحك 🥺"><span>🥺</span><strong>لو وحشتيني</strong></button><button class="secret-card" data-note="تصبحي على خير يا أجمل فرح. أتمنى تنامي مرتاحة وتحلمي بأحلام جميلة 🌙"><span>🌙</span><strong>قبل النوم</strong></button><button class="secret-card" data-note="ابتسمي يا بنتي، الدنيا مش مستاهلة كل الزعل ده 😂 فيه واحد قعد يكتب أكواد كتير عشان يعملك الموقع ده ❤️"><span>😂</span><strong>لما تحتاجي تضحكي</strong></button><button class="secret-card" data-note="متنسيش أبداً إنك تستاهلي التقدير والاحترام والاهتمام، وإن جمالك كمان في روحك وتفاصيلك ❤️"><span>❤️</span><strong>رسالة من القلب</strong></button></div><div class="note-box" id="noteBox"><p id="noteText"></p><button class="btn outline" id="closeNote">إغلاق الرسالة</button></div></section>
-<section class="section music-section" id="music"><div class="section-title"><small>OUR SPECIAL SONG</small><h2>أغنية مخصوص ليكي 🎵</h2><div class="line"></div><p>اختار الأغنية اللي نفسك تهديها لفرح.</p></div><div class="music-card"><div class="disc">♫</div><h3>Something Special For Farah</h3><p>Every song tells a story ❤️</p><label class="btn">اختار الأغنية<input type="file" id="song" accept="audio/*"></label><audio id="player" controls style="display:none"></audio><div id="songName" style="color:var(--gold);margin-top:12px"></div></div></section>
-<section class="section" id="counter"><div class="section-title"><small>OUR STORY</small><h2>حكايتنا بالوقت ❤️</h2><div class="line"></div><p>اختار تاريخ بداية الحكاية عشان نحسب الأيام.</p></div><div class="date-box"><h3 style="color:var(--pink)">من أول يوم في حكايتنا</h3><input type="date" id="startDate"><div class="days-number" id="daysNumber">♡</div><div class="days-label" id="daysLabel">مستنيين نعرف بداية الحكاية</div></div></section>
-<section class="section"><div class="final-box"><div class="gift">🎁</div><div class="eyebrow">ONE LAST SURPRISE</div><h2 style="color:var(--pink);font-size:28px;margin-top:10px">فيه حاجة أخيرة ليكي يا فرح</h2><p style="color:var(--muted);margin-top:12px">وصلتي لآخر الموقع، بس لسه أجمل كلمة مستخبية.</p><button class="btn" id="openFinal">افتحي هديتك الأخيرة ❤️</button><div id="finalMessage">يا فرح...\n\nأتمنى تكوني ابتسمتي ولو مرة واحدة. عملت الموقع ده عشان أقولك إنك تستاهلي حد يهتم بالتفاصيل الصغيرة اللي بتفرحك، وحد يتمنى يشوفك مبسوطة حتى في الأيام العادية.\n\nومتنسيش أبداً إنك جميلة، وإن ضحكتك تستاهل الدنيا كلها.\n\nخليكي دايماً فرح... زي اسمك بالظبط. ❤️🌹</div></div></section>
-<footer><strong>FARAH.</strong><p>Made with love, just for you.</p><p style="color:var(--pink)">A beautiful story deserves a beautiful memory ♡</p></footer><div class="lightbox" id="lightbox"><button id="closeLightbox">×</button><img id="lightboxImage" alt="صورة فرح"></div>
+:root{
+--bg:#190d16;--bg2:#24131e;--card:#2c1925;
+--pink:#ed9fbb;--pink2:#ffbfd5;--gold:#d1ae7c;
+--white:#fff5f8;--muted:#c1a9b6;--border:#ffffff19;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--white);font-family:'Cairo',sans-serif;overflow-x:hidden}
+button,input{font-family:inherit}
+button{cursor:pointer}
+a{text-decoration:none;color:inherit}
+::selection{background:var(--pink);color:var(--bg)}
+
+.preloader{
+position:fixed;inset:0;z-index:9999;background:#190d16;
+display:flex;justify-content:center;align-items:center;
+flex-direction:column;transition:.7s
+}
+.preloader span{font-size:65px;animation:pulse 1s infinite}
+.preloader p{color:var(--pink);letter-spacing:4px;margin-top:15px}
+
+.navbar{
+position:fixed;top:0;width:100%;z-index:100;padding:15px 7%;
+display:flex;justify-content:space-between;align-items:center;
+background:#190d16df;backdrop-filter:blur(20px);
+border-bottom:1px solid var(--border)
+}
+.logo{font-family:'Playfair Display',serif;color:var(--pink);font-size:25px;letter-spacing:4px}
+.nav-links{display:flex;gap:22px;font-size:12px;color:var(--muted)}
+.nav-links a:hover{color:var(--pink)}
+
+.hero{
+min-height:100vh;display:grid;grid-template-columns:1.1fr .9fr;
+align-items:center;gap:45px;padding:130px 10% 80px;
+position:relative;
+background:radial-gradient(ellipse at 10% 30%,#7a345355,transparent 45%),
+radial-gradient(ellipse at 90% 80%,#a14b7033,transparent 45%)
+}
+.hero-text{z-index:2}
+.eyebrow{color:var(--gold);letter-spacing:3px;font-size:12px;margin-bottom:20px}
+.hero h1{font-size:clamp(37px,5vw,65px);line-height:1.65;font-weight:700}
+.hero h1 span{color:var(--pink)}
+.hero-description{color:var(--muted);line-height:2.4;font-size:16px;max-width:500px;margin-top:20px}
+
+.btn{
+display:inline-flex;justify-content:center;align-items:center;gap:10px;
+padding:13px 27px;background:var(--pink);color:#24111c;
+border:1px solid var(--pink);font-weight:700;font-size:14px;
+margin-top:25px;transition:.3s;border-radius:3px
+}
+.btn:hover{background:transparent;color:var(--pink);transform:translateY(-4px)}
+.btn-outline{background:transparent;color:var(--gold);border-color:var(--gold)}
+.btn-outline:hover{background:var(--gold);color:#190d16}
+
+.hero-image{
+width:min(350px,100%);height:450px;margin:auto;padding:10px;
+border:1px solid var(--gold);position:relative;background:#30202b
+}
+.hero-image img{width:100%;height:100%;object-fit:cover}
+.hero-placeholder{height:100%;display:grid;place-items:center;text-align:center;color:var(--pink);font-size:20px;line-height:2}
+.hero-caption{position:absolute;bottom:-23px;left:-20px;background:var(--card);padding:13px 20px;color:var(--gold);font-family:'Playfair Display',serif}
+
+.section{padding:95px 8%}
+.section-title{text-align:center;margin-bottom:45px}
+.section-title small{color:var(--gold);letter-spacing:3px;font-size:11px}
+.section-title h2{color:var(--pink);font-size:34px;margin:12px 0}
+.section-title p{color:var(--muted);line-height:2;font-size:14px}
+.line{width:55px;height:1px;background:var(--gold);margin:18px auto}
+
+.letter-section{background:linear-gradient(140deg,#291723,#1c1119)}
+.letter-card{max-width:850px;margin:auto;padding:55px 45px;text-align:center;border:1px solid #d1ae7c55;background:#ffffff05;position:relative}
+.letter-card .icon{font-size:45px;color:var(--pink)}
+.letter-card p{color:#f1dbe5;font-size:16px;line-height:2.6;white-space:pre-line;margin-top:25px}
+.signature{color:var(--gold);font-family:'Playfair Display',serif;font-size:22px;margin-top:30px}
+
+.gallery-tools{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:35px}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:17px}
+.gallery-item{height:290px;position:relative;overflow:hidden;background:#382431;border:1px solid var(--border);cursor:pointer}
+.gallery-item img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.gallery-item:hover img{transform:scale(1.09)}
+.gallery-item .photo-number{position:absolute;bottom:12px;right:12px;padding:5px 12px;background:#190d16bb;color:white;font-size:11px}
+.gallery-empty{grid-column:1/-1;padding:50px 20px;text-align:center;color:var(--muted);border:1px dashed #ed9fbb55;line-height:2.5}
+
+.messages-section,.music-section{background:#21131c}
+.messages-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.message-card{background:linear-gradient(145deg,#392132,#281724);padding:28px 23px;border:1px solid var(--border);min-height:210px;transition:.3s}
+.message-card:hover{transform:translateY(-7px);border-color:var(--pink)}
+.message-card .number{color:var(--gold);font-size:12px}
+.message-card h3{color:var(--pink);font-size:18px;margin:13px 0}
+.message-card p{color:#d6bdca;line-height:2.2;font-size:13px}
+
+.reasons-box{max-width:700px;margin:auto;padding:50px 25px;background:linear-gradient(145deg,#432438,#271622);text-align:center;border:1px solid #d1ae7c55}
+.reason-count{color:var(--gold);font-size:13px}
+.reason-heart{font-size:55px;margin:20px;animation:pulse 1.3s infinite}
+.reason-text{font-size:23px;color:var(--pink2);min-height:75px;line-height:2}
+
+.secret-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.secret-card{min-height:150px;background:#30202b;border:1px solid #d1ae7c55;display:flex;justify-content:center;align-items:center;flex-direction:column;gap:10px;padding:20px;transition:.3s}
+.secret-card:hover{background:#49273b;transform:translateY(-5px)}
+.secret-card span{font-size:35px}
+.secret-card strong{color:var(--pink)}
+
+.music-card{max-width:650px;margin:auto;padding:40px 30px;text-align:center;background:#ffffff05;border:1px solid #d1ae7c66}
+.disc{height:115px;width:115px;border-radius:50%;background:linear-gradient(135deg,#e99bb7,#76506a);display:grid;place-items:center;font-size:42px;margin:auto auto 25px;animation:spin 9s linear infinite;animation-play-state:paused}
+.disc.playing{animation-play-state:running}
+.music-card h3{color:var(--pink)}
+.music-card p{color:var(--muted);font-size:13px;margin-top:10px}
+audio{width:100%;margin-top:25px}
+#songName{color:var(--gold);margin-top:15px;font-size:13px}
+
+.date-box{max-width:600px;margin:auto;padding:35px 25px;background:#30202b;text-align:center;border:1px solid var(--border)}
+.date-box input{display:block;margin:20px auto;padding:12px;color:#24131e;background:#fff;border:0;border-radius:3px}
+.days-number{font-size:45px;color:var(--pink);font-weight:800}
+.days-label{color:var(--muted)}
+
+.final-box{max-width:750px;margin:auto;padding:55px 25px;text-align:center;background:linear-gradient(140deg,#4b293c,#251622);border:1px solid #d1ae7c66}
+.gift-icon{font-size:60px;margin-bottom:20px}
+#finalMessage{display:none;color:#ffd3e3;font-size:17px;line-height:2.7;margin-top:30px;animation:fade .8s;white-space:pre-line}
+
+.lightbox{display:none;position:fixed;inset:0;z-index:1000;background:#08050bed;justify-content:center;align-items:center;padding:25px}
+.lightbox.active{display:flex}
+.lightbox img{max-width:95%;max-height:85vh;object-fit:contain}
+.lightbox button{position:absolute;top:20px;left:25px;background:transparent;color:white;font-size:35px;border:0}
+
+footer{background:#100810;border-top:1px solid var(--border);padding:45px 20px;text-align:center;color:var(--muted);line-height:2.5}
+.footer-logo{font-family:'Playfair Display',serif;color:var(--pink);font-size:29px;letter-spacing:5px}
+
+.reveal{opacity:0;transform:translateY(30px);transition:.8s}
+.reveal.show{opacity:1;transform:translateY(0)}
+.float-heart{position:fixed;bottom:-40px;pointer-events:none;z-index:200;animation:floatUp linear forwards}
+
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+@keyframes pulse{50%{transform:scale(1.13)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes fade{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+
+@media(max-width:900px){
+.hero{grid-template-columns:1fr;text-align:center}
+.hero-description{margin:auto}
+.gallery-grid{grid-template-columns:repeat(3,1fr)}
+.messages-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+.navbar{padding:14px 4%}
+.logo{font-size:19px}
+.nav-links{gap:9px;font-size:10px}
+.hero{padding:120px 6% 65px}
+.hero h1{font-size:36px}
+.hero-image{height:380px}
+.section{padding:70px 5%}
+.section-title h2{font-size:27px}
+.gallery-grid{grid-template-columns:repeat(2,1fr);gap:10px}
+.gallery-item{height:220px}
+.messages-grid{grid-template-columns:1fr}
+.secret-grid{grid-template-columns:1fr 1fr}
+.letter-card{padding:35px 20px}
+.reason-text{font-size:19px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="preloader" id="preloader">
+<span>❤️</span>
+<p>MADE FOR FARAH</p>
+</div>
+
+<nav class="navbar">
+<div class="logo">FARAH.</div>
+<div class="nav-links">
+<a href="#home">الرئيسية</a>
+<a href="#letter">رسالتي</a>
+<a href="#gallery">الصور</a>
+<a href="#messages">كلام ليكي</a>
+<a href="#music">الأغنية</a>
+</div>
+</nav>
+
+<header class="hero" id="home">
+<div class="hero-text">
+<div class="eyebrow">A LITTLE PIECE OF MY HEART</div>
+<h1>إنتِ أجمل صدفة <span>حصلت في حياتي يا فرح ❤️</span></h1>
+<p class="hero-description">
+إلى أجمل فرح في الدنيا...
+يمكن الموقع ده مجرد أكواد وصور وكلام،
+لكن وراه شخص حب يعملك حاجة مختلفة،
+حاجة تكون مخصوص ليكي إنتِ وبس.
+</p>
+<a class="btn" href="#letter">ابدئي الحكاية ♡</a>
+</div>
+
+<div class="hero-image" id="heroImage">
+<div class="hero-placeholder">🌹<br>صورة فرح الرئيسية</div>
+<div class="hero-caption">My Favorite Person.</div>
+</div>
+</header>
+
+<section class="section letter-section reveal" id="letter">
+<div class="section-title">
+<small>WORDS FROM MY HEART</small>
+<h2>رسالة ليكي يا فرح 💌</h2>
+<div class="line"></div>
+<p>في كلام كتير نفسي أقولهولك...</p>
+</div>
+
+<div class="letter-card">
+<div class="icon">♡</div>
+<p>
+يا فرح...
+
+مش عارف أبدأ كلامي منين،
+بس كل اللي أعرفه إني حبيت أعملك حاجة مختلفة،
+حاجة أول ما تشوفيها تعرفي إنها معمولة مخصوص عشانك.
+
+يمكن الكلام ساعات ميقدرش يوصف كل اللي جوانا،
+لكن حبيت أقولك إنك إنسانة جميلة،
+وإن وجودك وضحكتك وتفاصيلك الصغيرة ليهم مكانة حلوة.
+
+أتمنى أشوفك دايماً مبسوطة،
+وكل يوم في حياتك يكون أحلى من اللي قبله.
+
+ولو الموقع ده قدر يرسم ابتسامة صغيرة على وشك،
+يبقى أنا كده حققت أحلى هدف.
+
+خلي بالك من نفسك يا فرح،
+ومتنسيش إنك تستاهلي كل حاجة جميلة. ❤️
+</p>
+<div class="signature">With Love, Always ♡</div>
+</div>
+</section>
+
+<section class="section reveal" id="gallery">
+<div class="section-title">
+<small>YOUR BEAUTIFUL WORLD</small>
+<h2>ألبوم صور فرح 📸</h2>
+<div class="line"></div>
+<p>صورك هتفضل محفوظة وتظهر لكل شخص يفتح الموقع ❤️</p>
+</div>
+
+<div class="gallery-tools">
+<a class="btn" href="https://github.com/t21563231-stack/farah-love-page" target="_blank">
++ رفع صور جديدة على GitHub
+</a>
+</div>
+
+<p id="photoCount" style="text-align:center;color:var(--gold);margin-bottom:25px">
+جاري تحميل الصور ❤️
+</p>
+
+<div class="gallery-grid" id="galleryGrid">
+<div class="gallery-empty">جاري تحميل صور فرح ❤️</div>
+</div>
+</section>
+
+<section class="section messages-section reveal" id="messages">
+<div class="section-title">
+<small>SWEET WORDS FOR YOU</small>
+<h2>كلام من قلبي ليكي 💗</h2>
+<div class="line"></div>
+<p>رسائل طويلة، شوية دلع، وشوية هزار مخصوص لفرح.</p>
+</div>
+
+<div class="messages-grid">
+
+<div class="message-card">
+<span class="number">01 — LOVE</span>
+<h3>إنتِ حكاية جميلة</h3>
+<p>عارفة يا فرح، في ناس بتعدي في حياتنا عادي، وفي ناس بتسيب أثر حلو من غير ما تحاول. إنتِ من النوع التاني، وده شيء مميز جداً. أتمنى تفضلي دايماً مبسوطة وضحكتك منورة الدنيا.</p>
+</div>
+
+<div class="message-card">
+<span class="number">02 — SMILE</span>
+<h3>ضحكتك حكاية</h3>
+<p>لو الضحكة الحلوة كانت جائزة، فأنتِ تستاهلي تاخدي المركز الأول كل يوم. وبالمناسبة، ممنوع الزعل لفترات طويلة، لأن ابتسامتك أحلى بكتير من أي حاجة تانية.</p>
+</div>
+
+<div class="message-card">
+<span class="number">03 — CUTE</span>
+<h3>يا بنتي إنتِ جميلة!</h3>
+<p>أنا مش عارف إنتِ بتعملي إيه، بس واضح إنك واخدة كورس احتراف في خطف الانتباه. يعني الواحد يدخل يقول كلمتين، يلاقي نفسه نسي كان داخل يقول إيه أصلاً 😂❤️</p>
+</div>
+
+<div class="message-card">
+<span class="number">04 — CARE</span>
+<h3>خلي بالك من نفسك</h3>
+<p>متنسيش تهتمي بنفسك وتدي لنفسك وقت ترتاحي، ومتضغطيش على نفسك عشان ترضي كل الناس. إنتِ كفاية زي ما إنتِ، وتستاهلي حد يشوف جمال روحك قبل أي حاجة.</p>
+</div>
+
+<div class="message-card">
+<span class="number">05 — HAPPINESS</span>
+<h3>نفسي أشوفك مبسوطة</h3>
+<p>نفسي كل حاجة نفسك فيها تتحقق، وكل حلم عندك يبقى حقيقة. ولو يومك كان صعب، أتمنى تفتكري إن بكرة ممكن يكون أحلى، وإنك تستاهلي الفرحة من غير أي سبب.</p>
+</div>
+
+<div class="message-card">
+<span class="number">06 — FUN</span>
+<h3>اعتراف خطير 😂</h3>
+<p>عندي اعتراف لازم تعرفيه... واضح إنك بقيتي بتاخدي مساحة كبيرة من التفكير، وده محتاج اجتماع عاجل لمناقشة الموضوع. والنتيجة المبدئية: مفيش حل، إنتِ السبب 😂❤️</p>
+</div>
+
+<div class="message-card">
+<span class="number">07 — SPECIAL</span>
+<h3>إنتِ مش شبه حد</h3>
+<p>مش لازم تكوني كاملة عشان تكوني مميزة، تفاصيلك وطريقتك وشخصيتك هي اللي بتخليكي إنتِ. وأجمل حاجة إن كل شخص له حكاية مختلفة، وحكايتك تستاهل تتكتب بحروف جميلة.</p>
+</div>
+
+<div class="message-card">
+<span class="number">08 — LITTLE THINGS</span>
+<h3>التفاصيل الصغيرة</h3>
+<p>ساعات كلمة بسيطة منك ممكن تغير مزاج يوم كامل، وساعات ضحكة صغيرة تعمل فرق كبير. عشان كده متستهونيش أبداً بالتفاصيل الحلوة، لأنها هي اللي بتخلي الذكريات مميزة.</p>
+</div>
+
+<div class="message-card">
+<span class="number">09 — DREAMS</span>
+<h3>أحلامك مهمة</h3>
+<p>أتمنى متتنازليش عن أحلامك، وتفضلي مؤمنة بنفسك حتى في الأيام الصعبة. عندك حق تفرحي وتنجحي وتعيشي حياة جميلة، وربنا يكتبلك الخير في كل خطوة.</p>
+</div>
+
+<div class="message-card">
+<span class="number">10 — FOREVER</span>
+<h3>إلى فرح ❤️</h3>
+<p>لو فيه رسالة واحدة عايزها توصلك من الموقع ده، فهي إنك شخص يستاهل الكلام الحلو والاهتمام. خلي أيامك مليانة حب وفرحة، ومتخليش حاجة تطفي النور اللي جواكي.</p>
+</div>
+
+<div class="message-card">
+<span class="number">11 — PRINCESS</span>
+<h3>يا أميرة</h3>
+<p>بصراحة أنا محتاج أعرف إزاي الواحد يتعامل مع حد بالجمال ده من غير ما يبتسم تلقائي؟ الموضوع صعب جداً، وفيه شبهة سحر، وأنا بطلب التحقيق في الموضوع فوراً 😂🌹</p>
+</div>
+
+<div class="message-card">
+<span class="number">12 — THANK YOU</span>
+<h3>شكراً يا فرح</h3>
+<p>شكراً لكل مرة كنتِ فيها على طبيعتك، ولكل لحظة حلوة ولكل كلمة جميلة. يمكن الحاجات البسيطة مش بنعرف قيمتها وقتها، لكن ساعات بتفضل في الذاكرة مدة طويلة.</p>
+</div>
+
+</div>
+</section>
+
+<section class="section reveal" id="reasons">
+<div class="section-title">
+<small>100 REASONS</small>
+<h2>100 سبب يخلوكي مميزة ❤️</h2>
+<div class="line"></div>
+<p>كل مرة اضغطي واكتشفي سبب جديد.</p>
+</div>
+
+<div class="reasons-box">
+<div class="reason-count" id="reasonCount">السبب 1 من 100</div>
+<div class="reason-heart">❤️</div>
+<div class="reason-text" id="reasonText">لأن ابتسامتك بتخلي الدنيا أحلى.</div>
+<button class="btn" onclick="nextReason()">السبب التالي ←</button>
+</div>
+</section>
+
+<section class="section reveal" id="secrets">
+<div class="section-title">
+<small>OPEN WHEN YOU NEED</small>
+<h2>رسائل صغيرة ليكي 💌</h2>
+<div class="line"></div>
+<p>اختاري الرسالة اللي محتاجة تسمعيها دلوقتي.</p>
+</div>
+
+<div class="secret-grid">
+<button class="secret-card" onclick="openNote(0)"><span>🌧️</span><strong>افتحيني وقت الزعل</strong></button>
+<button class="secret-card" onclick="openNote(1)"><span>🌸</span><strong>افتحيني وقت الفرح</strong></button>
+<button class="secret-card" onclick="openNote(2)"><span>🥺</span><strong>لو وحشتيني</strong></button>
+<button class="secret-card" onclick="openNote(3)"><span>🌙</span><strong>قبل النوم</strong></button>
+<button class="secret-card" onclick="openNote(4)"><span>😂</span><strong>لما تحتاجي تضحكي</strong></button>
+<button class="secret-card" onclick="openNote(5)"><span>❤️</span><strong>رسالة من القلب</strong></button>
+</div>
+
+<div class="final-box" id="noteBox" style="display:none;margin-top:25px">
+<p id="noteText" style="line-height:2.5;color:var(--pink2)"></p>
+<button class="btn btn-outline" onclick="document.getElementById('noteBox').style.display='none'">إغلاق الرسالة</button>
+</div>
+</section>
+
+<section class="section music-section reveal" id="music">
+<div class="section-title">
+<small>OUR SPECIAL SONG</small>
+<h2>أغنية مخصوص ليكي 🎵</h2>
+<div class="line"></div>
+<p>اختار الأغنية اللي نفسك تهديها لفرح.</p>
+</div>
+
+<div class="music-card">
+<div class="disc" id="disc">♫</div>
+<h3>Something Special For Farah</h3>
+<p>Every song tells a story ❤️</p>
+
+<label class="btn">
+اختار الأغنية
+<input type="file" id="song" accept="audio/*" hidden>
+</label>
+
+<audio id="player" controls style="display:none"></audio>
+<div id="songName"></div>
+</div>
+</section>
+
+<section class="section reveal" id="counter">
+<div class="section-title">
+<small>OUR STORY</small>
+<h2>حكايتنا بالوقت ❤️</h2>
+<div class="line"></div>
+<p>اختار تاريخ بداية الحكاية عشان نحسب الأيام.</p>
+</div>
+
+<div class="date-box">
+<h3 style="color:var(--pink)">من أول يوم في حكايتنا</h3>
+<input type="date" id="startDate">
+<div class="days-number" id="daysNumber">♡</div>
+<div class="days-label" id="daysLabel">مستنيين نعرف بداية الحكاية</div>
+</div>
+</section>
+
+<section class="section reveal">
+<div class="final-box">
+<div class="gift-icon">🎁</div>
+<div class="eyebrow">ONE LAST SURPRISE</div>
+<h2 style="color:var(--pink);font-size:30px">فيه حاجة أخيرة ليكي يا فرح</h2>
+<p style="color:var(--muted);margin-top:15px">وصلتي لآخر الموقع، بس لسه أجمل كلمة مستخبية.</p>
+<button class="btn" onclick="openFinal()">افتحي هديتك الأخيرة ❤️</button>
+
+<div id="finalMessage">
+يا فرح...
+
+لو وصلتي لحد هنا، فأتمنى تكوني ابتسمتي ولو مرة واحدة.
+
+أنا عملت الموقع ده عشان أقولك إنك تستاهلي
+حد يهتم بالتفاصيل الصغيرة اللي بتفرحك،
+وحد يفتكر يقولك كلام حلو،
+وحد يتمنى يشوفك مبسوطة حتى في الأيام العادية.
+
+ومتنسيش أبداً إنك جميلة،
+وإن ضحكتك تستاهل الدنيا كلها.
+
+وأخيراً...
+مفيش زرار في الموقع ده يقدر يوصف كل الكلام الحلو اللي ليكي.
+
+خليكي دايماً فرح... زي اسمك بالظبط. ❤️🌹
+</div>
+</div>
+</section>
+
+<footer>
+<div class="footer-logo">FARAH.</div>
+<p>Made with love, just for you.</p>
+<p style="color:var(--pink)">A beautiful story deserves a beautiful memory ♡</p>
+</footer>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+<button onclick="closeLightbox()">×</button>
+<img id="lightboxImage" src="" alt="صورة فرح">
+</div>
+
 <script>
-const photos=[];const input=document.getElementById('photos'),grid=document.getElementById('galleryGrid'),hero=document.getElementById('heroImage');function renderPhotos(){grid.innerHTML='';document.getElementById('photoCount').textContent=photos.length+' / 20 صورة';if(!photos.length){grid.innerHTML='<div class="gallery-empty">❤️<br>لسه مفيش صور، ضيفي صور فرح هنا.</div>';hero.innerHTML='<div class="placeholder">🌹<br>صورة فرح الرئيسية</div><div class="caption">My Favorite Person.</div>';return}photos.forEach((url,i)=>{const card=document.createElement('div');card.className='gallery-item';const img=document.createElement('img');img.src=url;img.alt='صورة فرح رقم '+(i+1);img.onclick=()=>{document.getElementById('lightboxImage').src=url;document.getElementById('lightbox').classList.add('active')};const del=document.createElement('button');del.textContent='×';del.title='حذف الصورة';del.onclick=()=>{URL.revokeObjectURL(photos[i]);photos.splice(i,1);renderPhotos()};card.append(img,del);grid.append(card)});hero.innerHTML='<img src="'+photos[0]+'" alt="فرح"><div class="caption">My Favorite Person.</div>'}input.addEventListener('change',()=>{const files=Array.from(input.files||[]).filter(f=>f.type.startsWith('image/'));if(photos.length+files.length>20)alert('ممكن تضيف لحد 20 صورة فقط.');files.slice(0,20-photos.length).forEach(f=>photos.push(URL.createObjectURL(f)));renderPhotos();input.value=''});document.getElementById('clearPhotos').onclick=()=>{if(photos.length&&confirm('متأكد إنك عايز تحذف كل الصور؟')){photos.forEach(URL.revokeObjectURL);photos.length=0;renderPhotos()}};renderPhotos();document.getElementById('closeLightbox').onclick=()=>document.getElementById('lightbox').classList.remove('active');document.getElementById('lightbox').onclick=e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('active')};const reasons=['لأن ابتسامتك بتخلي الدنيا أحلى.','لأن ضحكتك ليها صوت مميز.','لأنك جميلة من جوا ومن برا.','لأن اسمك لوحده بيجيب البهجة.','لأنك تستاهلي كل حاجة حلوة.','لأن طريقتك في الكلام مختلفة.','لأنك بتعرفي تفرحي اللي حواليكي.','لأن عندك تفاصيل محدش شبهك فيها.','لأنك شخص مميز.','لأنك فرح، واسمك على مسماكي.'];let ri=0;function showReason(){document.getElementById('reasonCount').textContent='السبب '+(ri+1)+' من '+reasons.length;document.getElementById('reasonText').textContent=reasons[ri]}document.getElementById('nextReason').onclick=()=>{ri=(ri+1)%reasons.length;showReason()};showReason();document.querySelectorAll('.secret-card').forEach(b=>b.onclick=()=>{document.getElementById('noteText').textContent=b.dataset.note;document.getElementById('noteBox').style.display='block';document.getElementById('noteBox').scrollIntoView({behavior:'smooth',block:'center'})});document.getElementById('closeNote').onclick=()=>document.getElementById('noteBox').style.display='none';const song=document.getElementById('song'),player=document.getElementById('player');let songUrl=null;song.addEventListener('change',()=>{const f=song.files[0];if(!f||!f.type.startsWith('audio/'))return;if(songUrl)URL.revokeObjectURL(songUrl);songUrl=URL.createObjectURL(f);player.src=songUrl;player.style.display='block';document.getElementById('songName').textContent='🎵 '+f.name});document.getElementById('startDate').addEventListener('change',e=>{const out=document.getElementById('daysNumber'),label=document.getElementById('daysLabel');if(!e.target.value)return;const start=new Date(e.target.value+'T00:00:00'),now=new Date();if(isNaN(start)||start>now){out.textContent='♡';label.textContent='اختار تاريخ صحيح من الماضي أو اليوم';return}const today=new Date(now.getFullYear(),now.getMonth(),now.getDate());out.textContent=Math.floor((today-start)/86400000);label.textContent='يوم جميل من بداية الحكاية ❤️'});document.getElementById('openFinal').onclick=()=>{const m=document.getElementById('finalMessage');m.style.display='block';m.scrollIntoView({behavior:'smooth',block:'center'})};
-</script></body></html>
+// PRELOADER
+window.addEventListener("load",()=>{
+setTimeout(()=>{
+document.getElementById("preloader").style.opacity="0";
+setTimeout(()=>document.getElementById("preloader").style.display="none",700);
+},500);
+});
+
+// =====================================
+// GITHUB PHOTO GALLERY
+// =====================================
+
+const gallery=document.getElementById("galleryGrid");
+const photoCount=document.getElementById("photoCount");
+const heroImage=document.getElementById("heroImage");
+
+const GITHUB_API=
+"https://api.github.com/repos/t21563231-stack/farah-love-page/contents/";
+
+const imageExtensions=/\.(jpg|jpeg|png|webp|gif|avif)$/i;
+
+let photos=[];
+
+async function updateGallery(){
+
+gallery.innerHTML=`
+<div class="gallery-empty">
+❤️<br>جاري تحميل صور فرح...
+</div>`;
+
+try{
+
+const response=await fetch(GITHUB_API);
+
+if(!response.ok){
+throw new Error("GitHub API error: "+response.status);
+}
+
+const files=await response.json();
+
+if(!Array.isArray(files)){
+throw new Error("Invalid GitHub response");
+}
+
+photos=files
+.filter(file=>
+file.type==="file" &&
+imageExtensions.test(file.name)
+)
+.sort((a,b)=>
+a.name.localeCompare(b.name,undefined,{
+numeric:true,
+sensitivity:"base"
+})
+)
+.slice(0,20)
+.map(file=>({
+name:file.name,
+url:file.download_url
+}));
+
+photoCount.textContent=photos.length+" / 20 صورة";
+
+gallery.innerHTML="";
+
+if(photos.length===0){
+
+gallery.innerHTML=`
+<div class="gallery-empty">
+❤️<br>
+لسه مفيش صور في مستودع GitHub.<br>
+ارفع صورك في الصفحة الرئيسية للمستودع.
+</div>`;
+
+heroImage.innerHTML=`
+<div class="hero-placeholder">
+🌹<br>صورة فرح الرئيسية
+</div>
+<div class="hero-caption">My Favorite Person.</div>`;
+
+return;
+}
+
+photos.forEach((photo,index)=>{
+
+const card=document.createElement("div");
+card.className="gallery-item";
+
+const img=document.createElement("img");
+img.src=photo.url;
+img.alt="صورة فرح رقم "+(index+1);
+img.loading="lazy";
+img.onclick=()=>showPhoto(photo.url);
+
+const number=document.createElement("div");
+number.className="photo-number";
+number.textContent="FARAH — "+(index+1);
+
+card.append(img,number);
+gallery.appendChild(card);
+
+});
+
+heroImage.innerHTML="";
+
+const mainImage=document.createElement("img");
+mainImage.src=photos[0].url;
+mainImage.alt="فرح";
+
+const caption=document.createElement("div");
+caption.className="hero-caption";
+caption.textContent="My Favorite Person.";
+
+heroImage.append(mainImage,caption);
+
+}catch(error){
+
+console.error(error);
+
+photoCount.textContent="تعذر تحميل الصور";
+
+gallery.innerHTML=`
+<div class="gallery-empty">
+تعذر تحميل الصور من GitHub.<br>
+تأكد أن المستودع Public وحاول مرة أخرى.
+</div>`;
+
+}
+
+}
+
+// LIGHTBOX
+function showPhoto(url){
+document.getElementById("lightboxImage").src=url;
+document.getElementById("lightbox").classList.add("active");
+}
+
+function closeLightbox(){
+document.getElementById("lightbox").classList.remove("active");
+}
+
+// 100 REASONS
+const reasons=[
+"لأن ابتسامتك بتخلي الدنيا أحلى.",
+"لأن ضحكتك ليها صوت مميز.",
+"لأنك جميلة من جوا ومن برا.",
+"لأن اسمك لوحده بيجيب البهجة.",
+"لأنك تستاهلي كل حاجة حلوة.",
+"لأن طريقتك في الكلام مختلفة.",
+"لأنك بتعرفي تفرحي اللي حواليكي.",
+"لأن عندك تفاصيل محدش شبهك فيها.",
+"لأنك شخص مميز.",
+"لأنك فرح، واسمك على مسماكي.",
+"لأن ضحكتك أحلى من أي أغنية.",
+"لأنك تستاهلي الاهتمام.",
+"لأن وجودك له معنى جميل.",
+"لأنك مش شبه أي حد.",
+"لأنك تستاهلي أحلى أيام.",
+"لأن روحك جميلة.",
+"لأنك بتخلي اللحظات البسيطة مميزة.",
+"لأنك تستاهلي كلام حلو كل يوم.",
+"لأنك قمر حتى وإنتِ مش واخدة بالك.",
+"لأنك عندك طاقة جميلة.",
+"لأنك تستاهلي الفرح.",
+"لأن تفاصيلك كلها لطيفة.",
+"لأنك بتخلّي الواحد يبتسم.",
+"لأنك جميلة بطبيعتك.",
+"لأن قلبك يستاهل الخير.",
+"لأنك تستاهلي حد يسمعك.",
+"لأنك تستاهلي أحلامك تتحقق.",
+"لأنك بتضيفي للحياة لون جميل.",
+"لأنك شخص يتفتكر بالخير.",
+"لأنك مميزة بطريقتك.",
+"لأنك تستاهلي المفاجآت الحلوة.",
+"لأنك جميلة حتى في أبسط حالاتك.",
+"لأنك تستاهلي الراحة والطمأنينة.",
+"لأنك مش محتاجة تتغيري عشان تعجبي حد.",
+"لأنك بتستاهلي كل ابتسامة.",
+"لأنك عندك حضور جميل.",
+"لأنك بتعرفي تخلي الكلام لطيف.",
+"لأنك تستاهلي حد يقدّر تعبك.",
+"لأنك أحلى من أي فلتر.",
+"لأنك تستاهلي الدلع.",
+"لأنك عندك أحلام جميلة.",
+"لأنك تستاهلي تكوني فخورة بنفسك.",
+"لأنك بتخلّي الذكريات أحلى.",
+"لأنك شخصية مختلفة.",
+"لأنك تستاهلي يوم جميل.",
+"لأنك تستاهلي ورد كتير.",
+"لأنك تستاهلي رسالة حلوة.",
+"لأنك ضحكتك بتعدي.",
+"لأنك تستاهلي الاهتمام بالتفاصيل.",
+"لأنك تستاهلي كلام من القلب.",
+"لأنك جميلة من غير مجهود.",
+"لأنك تستاهلي النجاح.",
+"لأنك عندك حاجة مميزة.",
+"لأنك بتخلي الدنيا ألطف.",
+"لأنك تستاهلي الحب والاحترام.",
+"لأنك شخص مهم.",
+"لأنك تستاهلي أحلى مفاجأة.",
+"لأنك بتفرقي في حياة الناس.",
+"لأنك تستاهلي كل خير.",
+"لأنك تستاهلي الضحك من قلبك.",
+"لأنك عندك ابتسامة مميزة.",
+"لأنك تستاهلي حد يفتكرك.",
+"لأنك جميلة حتى في سكوتك.",
+"لأنك تستاهلي أيام هادية.",
+"لأنك بتعرفي تخلّي التفاصيل حلوة.",
+"لأنك تستاهلي التقدير.",
+"لأنك تستاهلي راحة البال.",
+"لأنك مش نسخة من حد.",
+"لأنك تستاهلي كل الأمنيات.",
+"لأنك تستاهلي فرحة من غير مناسبة.",
+"لأنك شخص لطيف.",
+"لأنك تستاهلي هدية حلوة.",
+"لأنك بتخلي الكلام له معنى.",
+"لأنك تستاهلي أيام مليانة ورد.",
+"لأنك تستاهلي تكوني سعيدة.",
+"لأنك بتضيفي بهجة للمكان.",
+"لأنك تستاهلي حد يضحكك.",
+"لأنك عندك روح جميلة.",
+"لأنك تستاهلي أحلى الحكايات.",
+"لأنك بتخلي اليوم أحسن.",
+"لأنك تستاهلي تسمعي كلام حلو.",
+"لأنك تستاهلي تحقيق أحلامك.",
+"لأنك تستاهلي حد يشجعك.",
+"لأنك مميزة من غير مقارنة.",
+"لأنك تستاهلي كل لحظة حلوة.",
+"لأنك عندك ضحكة ما تتنسيش.",
+"لأنك تستاهلي هدوء وسلام.",
+"لأنك جميلة في تفاصيلك.",
+"لأنك تستاهلي فرحة كبيرة.",
+"لأنك تستاهلي أحسن نسخة من أيامك.",
+"لأنك بتخلّي الحكاية ألطف.",
+"لأنك تستاهلي كل الدعم.",
+"لأنك تستاهلي الكلام الجميل.",
+"لأنك تستاهلي حياة مليانة إنجازات.",
+"لأنك تستاهلي تكوني فخورة بنفسك.",
+"لأنك تستاهلي حد يهتم بتفاصيلك.",
+"لأنك تستاهلي وردة كل يوم.",
+"لأنك تستاهلي كل حاجة حلوة في الدنيا.",
+"لأنك فرح... ودي لوحدها حكاية ❤️"
+];
+
+let reasonIndex=0;
+
+function nextReason(){
+reasonIndex=(reasonIndex+1)%reasons.length;
+document.getElementById("reasonCount").textContent=
+"السبب "+(reasonIndex+1)+" من 100";
+document.getElementById("reasonText").textContent=
+reasons[reasonIndex];
+}
+
+// SECRET NOTES
+const notes=[
+"يا فرح، عارفة إن مش كل الأيام بتكون سهلة، بس متنسيش إنك أقوى من أيام كتير عدت عليكي. خدي نفس، واهدي، وافتكري إنك تستاهلي كل الخير. ❤️",
+"لو إنتِ مبسوطة دلوقتي، أتمنى الفرحة دي تفضل معاكي كتير. اضحكي من قلبك، واحتفلي بكل حاجة حلوة حتى لو كانت صغيرة. 🌸",
+"لو وحشتيني، فدي رسالة بتقولك إنك شخص ليه مكانة حلوة، وإن فيه حد حب يعملك موقع كامل عشان يفرحك. 🥺",
+"تصبحي على خير يا أجمل فرح. أتمنى تنامي مرتاحة، وتحلمي بأحلام جميلة، وتصحى تلاقي يومك أجمل من كل توقعاتك. 🌙",
+"ابتسمي يا بنتي، الدنيا مش مستاهلة كل الزعل ده 😂 ولو مفيش سبب للضحك، افتكري إن فيه واحد قعد يكتب أكواد كتير عشان يعملك الموقع ده! ❤️",
+"يا فرح، متنسيش أبداً إنك تستاهلي التقدير والاحترام والاهتمام، وإن جمالك مش بس في شكلك، لكن كمان في روحك وتفاصيلك."
+];
+
+function openNote(index){
+document.getElementById("noteText").textContent=notes[index];
+document.getElementById("noteBox").style.display="block";
+document.getElementById("noteBox").scrollIntoView({
+behavior:"smooth",block:"center"
+});
+}
+
+// MUSIC
+const songInput=document.getElementById("song");
+const player=document.getElementById("player");
+const disc=document.getElementById("disc");
+let currentSongURL=null;
+
+songInput.addEventListener("change",function(){
+const file=this.files[0];
+if(!file||!file.type.startsWith("audio/"))return;
+
+if(currentSongURL)URL.revokeObjectURL(currentSongURL);
+
+currentSongURL=URL.createObjectURL(file);
+player.src=currentSongURL;
+player.style.display="block";
+document.getElementById("songName").textContent="🎵 "+file.name;
+});
+
+player.addEventListener("play",()=>disc.classList.add("playing"));
+player.addEventListener("pause",()=>disc.classList.remove("playing"));
+player.addEventListener("ended",()=>disc.classList.remove("playing"));
+
+// DATE COUNTER
+const dateInput=document.getElementById("startDate");
+
+function updateCounter(){
+if(!dateInput.value)return;
+
+const start=new Date(dateInput.value+"T00:00:00");
+const today=new Date();
+
+if(isNaN(start.getTime())||start>today){
+document.getElementById("daysNumber").textContent="♡";
+document.getElementById("daysLabel").textContent="اختار تاريخ صحيح من الماضي أو اليوم";
+return;
+}
+
+const difference=Math.floor(
+(new Date(today.getFullYear(),today.getMonth(),today.getDate())-start)/86400000
+);
+
+document.getElementById("daysNumber").textContent=difference;
+document.getElementById("daysLabel").textContent="يوم جميل من بداية الحكاية ❤️";
+}
+
+dateInput.addEventListener("change",updateCounter);
+
+// FINAL SURPRISE
+function openFinal(){
+const message=document.getElementById("finalMessage");
+message.style.display="block";
+message.scrollIntoView({behavior:"smooth",block:"center"});
+}
+
+// SCROLL ANIMATION
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add("show");
+observer.unobserve(entry.target);
+}
+});
+},{threshold:.1});
+
+document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+
+// FLOATING HEARTS
+function createHeart(){
+const heart=document.createElement("div");
+heart.className="float-heart";
+
+const icons=["❤️","💗","💕","🌸","♡"];
+heart.textContent=icons[Math.floor(Math.random()*icons.length)];
+
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(14+Math.random()*22)+"px";
+heart.style.animationDuration=(6+Math.random()*5)+"s";
+
+document.body.appendChild(heart);
+setTimeout(()=>heart.remove(),11000);
+}
+
+setInterval(createHeart,1000);
+
+// START GALLERY
+updateGallery();
+
+</script>
+</body>
+</html>
